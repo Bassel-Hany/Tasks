@@ -564,6 +564,7 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | G-AD-06 | Check team locations stay view-only | Medium | S | verify |
 | G-AD-07 | Design the audit log page | Medium | M | open |
 | G-AD-08 | Design session and security settings | Medium | L | open |
+| G-AD-09 | Link Administration nav tabs across main pages | Medium | S | verify |
 
 ### 6.13 Feedback Messages
 | ID | Gap | P | Size | Status |
@@ -990,6 +991,10 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: ad-overview
 - **G-AD-08** · No security area: forced sign-out, two-factor, session list.
   - Done when: Security and sessions screens are drawn and linked from the account card.
+  - Screens: ad-overview, ad-users
+- **G-AD-09** · The Administration left-nav tabs were not linked to each other, so the main pages could not be walked in the prototype.
+  - Done when: every nav tab on the 10 main pages opens its main page and the current tab has no link.
+  - Result (15 Dec 2026): 90 links on 10 main pages, read back and correct; flow "0 Administration · navigate all main pages" starts at Overview. Not covered: tabs inside pages (Users / Roles) and sub-screens.
   - Screens: ad-overview, ad-users
 - **G-FB-01** · Swap the source screens to the new Feedback components, module by module (AU, DB, PI, AM, AS, SE, SP, SC, WB, 3D, CF, AD, GL).
   - Done when: each module's messages use the components and the tracking list in the Brain shows the module as swapped.
