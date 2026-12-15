@@ -560,7 +560,7 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | G-AD-02 | Finish Administration chapters 07 to 11 | High | L | in-progress |
 | G-AD-03 | Explain what each role can do | High | L | open |
 | G-AD-04 | Add asset types to Administration | Medium | M | open |
-| G-AD-05 | Link the Contact support button | Low | S | open |
+| G-AD-05 | Link the Contact support button | Low | S | verify |
 | G-AD-06 | Check team locations stay view-only | Medium | S | verify |
 | G-AD-07 | Design the audit log page | Medium | M | open |
 | G-AD-08 | Design session and security settings | Medium | L | open |
@@ -682,6 +682,7 @@ Rule: if "Must finish" has more than 3 items, the day is already lost. Cut to 3.
 - 15 Dec 2026 · G-AM-02 (alert panel links to camera and asset) set to verify. 4 frames copied onto the Alerts page, 3 flow starts added, 9 card links. Still open in this module: G-AM-05, G-AM-09, G-AM-11 (partly done).
 - 15 Dec 2026 · G-AM-06 (bulk actions on tickets and alerts) and G-AM-08 (ticket life cycle: menus, confirm dialogs, timeline) set to verify. 36 new frames plus 6 flow starts; generic Flow N names on the Alerts page renamed. Figma versions saved.
 ## 9. Changelog (append only, newest first)
+- 15 Dec 2026 · G-AD-05 (Contact TwinMS support button) set to verify: confirm dialog B03 and Request sent frame B04 added in Administration 06, flow start "6 Contact TwinMS support (no buildings)".
 - 15 Dec 2026 · Administration: the left-nav tabs on the 10 main pages (Overview, General, Buildings & locations, Users & access, Teams, Vendors, Alerts & maintenance, Notifications, Integrations, My preferences) now link to each other, 90 links, read back and checked. Named flow "0 Administration · navigate all main pages" added at Overview. Not covered: tabs inside pages (Users / Roles) and sub-screens. 27 generic Flow N names remain on this page.
 - 15 Dec 2026 · Alerts & Maintenance flows audited (all frames linked or a flow start, no missing destinations, no dead ends); 15b and 15c added as flow starts. Tasks G-AM-06 and G-AM-08 deleted from the Brain because those options were dropped.
 - 15 Dec 2026 · Removed the G-AM-06 (bulk actions) and G-AM-08 (ticket actions menu, dialogs, timeline) frames from Figma, 39 frames, on the designer's decision. Both tasks parked. G-AM-02 copies kept.
@@ -982,6 +983,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: ad-rules
 - **G-AD-05** · The "Contact TwinMS support" button has no destination.
   - Done when: the button opens a defined contact flow or a mailto/portal decision is logged.
+  - Result (15 Dec 2026): The button on the empty Buildings page (B02) opens a confirm dialog (B03: "Contact TwinMS support?", Cancel / Send request), then a Request sent toast with Done (B04), linked back to B02. Assumptions to check: the real channel (in-app request, email or portal), what the request includes (name, organization, email), and the reply promise; the dialog has no free-text field. The read-only notes on other Buildings screens are plain text, not buttons, so they are not linked.
   - Screens: ad-overview
 - **G-AD-06** · Teams has team locations (3.3) with 4 screens. Locations are view-only (D-001), so these screens must be checked against that rule.
   - Done when: team locations only select from existing locations and never create or edit them.
