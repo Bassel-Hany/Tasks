@@ -363,7 +363,7 @@ Left rail order: Hub · Performance · Camera Feed · System Control · Alerts &
 | Side panel | 638 (1980/1440) · 560 (1024) | details panels |
 | App | 440 × 956 | mobile |
 
-⚠ Dashboard and Config use **1400**, not 1440 (see gap G-GL-02).
+Dashboard and Config moved from 1400 to 1440 on 16 Dec 2026 (G-GL-02).
 
 ### 3.3 Tokens and styles
 - Every colour bound to a Twin MS variable. Text uses library text styles (`hero`, `heading/XS–XL`, `body/XXS–XL`, `button/S–L`, `label/…`). Effects use library effect styles.
@@ -398,14 +398,14 @@ Status key: ✅ complete enough · 🟡 partial · 🔴 thin / needs work. "BP" 
 | 2 | Landing page | 🏠LandingPage `2:9768` | 0 | – | – | 🔴 | Page is **empty** |
 | 3 | Authentication | 🔐 `110:5772` | 21 (A01–A11+) | 1440 | 65 links | ✅ | v2 managed-accounts flow done; old v1 frames still on page |
 | 4 | Splash & loading | 🚀 `3084:1772` | ~4 + v2 exploration | 1920 | – | 🟡 | Exploration section not consolidated |
-| 5 | Operations Hub | 📊 `74:18` | 12 | 1980/**1400**/1024 | 2 links | 🟡 | Few states, nearly unlinked, 1400 ≠ 1440 |
+| 5 | Operations Hub | 📊 `74:18` | 12 | all | 2 links | 🟡 | Few states, nearly unlinked |
 | 6 | Performance Insights | 📈 `365:3607` | 27 | 1980/1440/1024 | **0 links** | 🟡 | 7 tabs designed, no interaction, 302 text nodes without a style |
 | 7 | Alerts & Maintenance | 🚨 `456:2580` | 78 | all | 544 links | ✅ | Most complete module; see gaps for alert states |
 | 8 | Assets | 📦 `1106:25396` | ~81 | all (pages) / 1376 (dialogs) | 139 links | 🟡 | Import flow excellent (35, 0 orphans); Add asset / bulk linking not prototyped |
 | 9 | Sensors | 📡 `911:532` | ~31 | 1980 only | 47 links | 🟡 | 1980 only; Add Sensor frames unnamed and unlinked |
 | 10 | Spare Parts | 🧩 `5225:88605` | ~120 (refactored flow D) | 1980 | ~801 links | ✅ | Strong; prototype variable debt (see G-SP-01) |
 | 11 | System Control | 🎛️ `1414:6529` | ~27 | 1980 only | 243 links | 🟡 | 31 % of text has no style; 1980 only |
-| 12 | Config (Workspace Builder) | 🛠️ `2919:1356` | 3 | 1980/**1400** | 19 links | 🟡 | No 1024; no empty/error states |
+| 12 | Config (Workspace Builder) | 🛠️ `2919:1356` | 3 | 1980/1440 | 19 links | 🟡 | No 1024; no empty/error states |
 | 13 | 3D View | 🏢 `2514:19099` | ~14 | 1980 | 58 links | 🟡 | Failure states exist for metadata only |
 | 14 | Camera Feed | 📹 `450:1631` | 23 | all | 107 links | ✅ | Missing offline-camera & permission states (verify) |
 | 15 | Administration | ⚙️ `4927:808` | **199** | 1980 only | 1,536 links | 🟡 | Chapters 02–06 strong; 07–11 are the first pass; Overview thin |
@@ -454,13 +454,13 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | ID | Gap | Why | P | Size | Status |
 |---|---|---|---|---|---|
 | G-GL-01 | Write the Brief and Landing pages | A new designer/dev has no entry point | Medium | M | open |
-| G-GL-02 | Move Hub and Config from 1400 to 1440 | Breaks the breakpoint system | Medium | M | open |
+| G-GL-02 | Move Hub and Config from 1400 to 1440 | Breaks the breakpoint system | Medium | M | done |
 | G-GL-03 | Replace old feedback styles on real screens | Two systems live side by side | High | XL | open |
 | G-GL-04 | Draw the role and permission matrix | Developers cannot build access control | High | L | done |
 | G-GL-05 | Check accessibility (contrast, focus, touch) | Needed for handoff and enterprise customers | Medium | L | open |
 | G-GL-06 | Decide Arabic / RTL scope | You support Arabic in preferences | Medium | XL | open |
 | G-GL-07 | Design the notification centre | The bell leads nowhere | Medium | M | done |
-| G-GL-08 | Design global search | Large systems need it | Low | M | open |
+| G-GL-08 | Design global search | Large systems need it | Low | M | done |
 | G-GL-09 | Bind hard-coded colours to variables | Theme changes will miss them | Medium | L | open |
 | G-GL-10 | Apply text styles to unstyled text | Typography drift | Medium | M | open |
 | G-GL-11 | Review and archive old UX review boards | Findings may be stale or already fixed | Low | S | open |
@@ -623,7 +623,6 @@ Open questions for the designer: can a Facility operator resolve an alert withou
 (empty, pick from Next)
 
 ### Next
-- G-GL-02 Fix 1400 → 1440 on Dashboard and Config
 - G-DB-02 / G-PI-02 widget and tab states
 
 ### Later
@@ -632,7 +631,7 @@ Open questions for the designer: can a Facility operator resolve an alert withou
 - Accessibility and RTL (G-GL-05, G-GL-06)
 
 ### Done (last 7 days)
-- 15–16 Dec: role and permission matrix (G-GL-04); notification centre (G-GL-07); alert states and alert panel links (G-AM-01, 02); technician result (G-AM-03); issue rows (G-AM-04); states index (G-AM-10); Contact support (G-AD-05); Administration nav (G-AD-09); prototype link audit (G-HO-02).
+- 15–16 Dec: role and permission matrix (G-GL-04); notification centre (G-GL-07); alert states and alert panel links (G-AM-01, 02); technician result (G-AM-03); issue rows (G-AM-04); states index (G-AM-10); Contact support (G-AD-05); Administration nav (G-AD-09); prototype link audit (G-HO-02); global search (G-GL-08); Hub and Config at 1440 (G-GL-02).
 - 13–14 Dec: Administration renamed; locations view-only; 3-step create ticket (3 entry points); error states; Reported Issues (list, panel, 4 states + In review, create, dismiss); side panels for alerts and tickets; New Issues KPI; page layout rhythm; Feedback catalogue (180).
 
 ### Daily template (copy, fill, keep in your notes)
@@ -681,6 +680,19 @@ Rule: if "Must finish" has more than 3 items, the day is already lost. Cut to 3.
 - 15 Dec 2026 · G-AM-02 (alert panel links to camera and asset) set to verify. 4 frames copied onto the Alerts page, 3 flow starts added, 9 card links. Still open in this module: G-AM-05, G-AM-09, G-AM-11 (partly done).
 - 15 Dec 2026 · G-AM-06 (bulk actions on tickets and alerts) and G-AM-08 (ticket life cycle: menus, confirm dialogs, timeline) set to verify. 36 new frames plus 6 flow starts; generic Flow N names on the Alerts page renamed. Figma versions saved.
 ## 9. Changelog (append only, newest first)
+- 16 Dec 2026 · Search panel quick actions redesigned: new component Search / Quick action (Ticket, Asset, Sensor; default and hover) with its own icon, one-line description and plus button. Not linked to the create forms (they are on other pages).
+- 16 Dec 2026 · Search panel colours: panel is surface-primary; cards, input and recent chips are surface-secondary (cards are lighter than their panel, as on the dashboard).
+- 16 Dec 2026 · Search panel tags now match the system. Allowed tags: assets and sensors use Online, Offline, Critical (health: Excellent, Good, Fair, Poor, Critical); tickets use Open, In progress, Overdue; issues use New. In repair, Needs service and Low do not exist in TwinMS and were removed. Tag style: 24 px high, radius 4, subdued fill.
+- 16 Dec 2026 · Decision by the user: top bar search is an icon without text at all sizes. It is a round glowing brand icon (same family as the bell) placed beside the location selector. Replaces the Search button with a label.
+- 16 Dec 2026 · Decision by the user: the top bar search is a button that opens the search panel (icon with the word Search at 1980 and 1440, icon with tooltip at 1024), placed beside the bell. The search field and its quick filter were removed from the bar.
+- 16 Dec 2026 · Top bar on the Global Search page: bell now has None, Unread and Critical states with a count (the original glow is kept for Critical); a pushpin replaces the lock icon for Pin location; quick filter (All, Assets, Tickets) inside the search field at 1980 and 1440.
+- 16 Dec 2026 · Top bar on the Global Search page: search now fills all space between location and live status with fixed gaps (24 px, 16 px at 1024); weather restored at 1980 and 1440; 1024 has a search field instead of an icon.
+- 16 Dec 2026 · Decision by the user: keep the original glowing bell in the top bar; the bell states with a count were removed. Top bar layout on the Global Search page is now three zones: title and location, search in the middle, live status with time and bell.
+- 16 Dec 2026 · Decision by the user: the top bar lock pins the selected location so it does not change by mistake between pages. Header / Lock screen replaced by Header / Pin location (off and on), attached to the location selector on the Global Search page.
+- 16 Dec 2026 · G-GL-08 top bar UX changes on the Global Search page: search and location on the left; live status, time, lock and bell on the right. New components: Header / Live status (Live, Delayed, Offline), Header / Notifications (None, Unread, Critical), Header / Lock screen. Weather removed from the bar; Main Campus removed from the subtitle. Other module headers are unchanged.
+- 16 Dec 2026 · G-GL-08 top bar harmonised on the Global Search page: search bar, location selector and lock now use the Live Data card style (no fill, 10% white border, radius 8, 48 px high, plain brand icon). Other module headers are unchanged.
+- 16 Dec 2026 · G-GL-08 global search redesigned: new search bar, panel and result rows; keyboard hints removed; Office Select became a location selector (All buildings) on the Global Search page only. 105 links, all targets valid.
+- 16 Dec 2026 · G-GL-08 global search designed: new page, 21 screens, 3 components, 102 links, 6 flow starts. G-GL-02 done: Operations Hub and Config resized from 1400 to 1440.
 - 16 Dec 2026 · Review status removed from the board and the Brain on the designer's decision. 10 finished tasks moved to done: G-GL-04, G-GL-07, G-AM-01, 02, 03, 04, 10, G-AD-05, G-AD-09, G-HO-02. 8 tasks with no recorded work moved back to open: G-GL-08, G-DB-04, G-AM-07, G-AS-06, G-CA-01, G-AD-06, G-AP-01, G-AP-02.
 - 16 Dec 2026 · Notification Center: the 21 copied Alerts screens were deleted at the designer's request, with the links that pointed to them. 36 frames, 6 flow starts remain.
 - 16 Dec 2026 · Notification Center page organised into one section with the same title, group, size and state bars as the Alerts page; components in their own section.
@@ -754,7 +766,7 @@ Rule: if "Must finish" has more than 3 items, the day is already lost. Cut to 3.
 ### 11.1 What to do (in this order)
 1. **Stop adding new features for a week.** The newest modules are excellent; the older ones are the risk. A product is judged by its weakest module.
 2. **Do the permission matrix first (G-GL-04).** It is a table, not screens, and it unblocks Administration, System Control, the app and developer handoff. Every "does the viewer see this button?" question gets answered once.
-3. **Fix the 1400 vs 1440 mistake now (G-GL-02).** Small, and it protects every later breakpoint.
+3. **Fix the 1400 vs 1440 mistake now (G-GL-02).** Small, and it protects every later breakpoint. (Done 16 Dec 2026.)
 4. **Treat states as the definition of done, not screens.** Your gap list is almost all states: empty, loading, offline, partial, denied. Use the checklist in 8.1 on each module before you move on.
 5. **Close the Feedback loop (G-FB-01).** You built a good catalogue; the product does not use it yet. Swap per module, starting with Alerts & Maintenance, where you already know the screens.
 6. **Click-test in Present mode before building more.** Nothing was click-tested this session. 4,000 links will have dead ones.
@@ -801,6 +813,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: dash-review
 - **G-GL-02** · Operations Hub and Config are drawn at 1400 px, but every other page follows 1440. The grid, spacing and breakpoints do not match the rest of the system.
   - Done when: both pages exist at 1440 with the same grid as Alerts; 1400 frames are archived; links still work.
+  - Result (16 Dec 2026): The Operations Hub (2845:4498) and Workspace Builder (3084:313) frames were resized in place from 1400 to 1440 with the 24 px margins kept; size bars and sections updated. The 8 Config links still have valid targets. No 1400 copy is kept on the canvas; the old frames are in Figma version history (Before Hub and Config 1440, and global search).
   - Screens: dash-1400, dash-1980
 - **G-GL-03** · A new Feedback catalogue exists (180 messages in Twin MS style), but the real screens still use the old toast/dialog styles. Two systems live side by side.
   - Done when: the tracked source screens in G-FB-01 use the Feedback components and no old styles remain in them.
@@ -822,6 +835,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: alerts-list
 - **G-GL-08** · No global search or command screen was found. Large systems need a fast way to jump to an asset, sensor, ticket or page.
   - Done when: search overlay with recent items, grouped results and empty state is designed, or a decision to skip it is logged.
+  - Result (16 Dec 2026): New Figma page, Global Search (51141:40170): 21 screens over the Operations Hub at 1980, 1440 and 1024. S0 closed, S1 recent, S2 loading, S3 results with a top result card, S4 assets only, S5 no results, S6 error. Redesigned the same day at the user's request: icon filter chips, result cards with coloured status, recently opened cards; keyboard hints removed. Office Select is now a location selector that shows the current scope (All buildings), on this page only. Components: Header / Search, Header / Location selector, Search / Status, Search / Result row, Search / Quick action, Search / Panel. Top bar rule: boxed items have no fill, a 10% white border, radius 8, 48 px height and a plain 24 px brand icon; the brand border is for hover and open only. New top bar order: title, location with Pin location attached and a round glowing search icon that opens the panel; on the right live status, time, weather (1980 and 1440) and the bell. The pin (formerly a lock) keeps the selected location (confirmed by the user): outline pushpin = not pinned, filled pushpin = pinned. Opens from the header or Ctrl K, closes with the close icon, the backdrop or Esc. Not done: the location menu, the search bar and location selector in other module headers, links from results to their pages (Figma cannot link between pages). Only the Assets and All filters are linked. Assumptions to check: what is searchable, quick actions, All buildings as the default scope, and whether results respect role permissions.
   - Screens: dash-1980
 - **G-GL-09** · Many fills are hard-coded hex values instead of Twin MS variables (about 7–14 % of solids on the busiest pages). A theme change will miss them.
   - Done when: remaining hard-coded fills on the audited pages are bound to variables, except images and vectors.
@@ -1061,7 +1075,7 @@ Each key is a JPEG in the `screens/` folder, also embedded in `TwinMS-Tasks.html
 | `issue-ticket-created` | `51003:24365` | Alerts · Issue · ticket created (I2) |
 | `create-from-alert` | `51023:30360` | Alerts · Create ticket from alert (A2) |
 | `dash-1980` | `186:6963` | Operations Hub · 1980 |
-| `dash-1400` | `2845:4498` | Operations Hub · 1400 (should be 1440) |
+| `dash-1400` | `2845:4498` | Operations Hub · 1440 (was 1400; the saved image is the old one) |
 | `dash-review` | `4691:2087` | Operations Hub · UX review board (06 Oct) |
 | `pi-water` | `365:3989` | Performance Insights · Water tab |
 | `pi-roi` | `2919:5380` | Performance Insights · ROI tab |
