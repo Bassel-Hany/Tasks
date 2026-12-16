@@ -401,11 +401,11 @@ Status key: ✅ complete enough · 🟡 partial · 🔴 thin / needs work. "BP" 
 | 5 | Operations Hub | 📊 `74:18` | 12 | all | 2 links | 🟡 | Few states, nearly unlinked |
 | 6 | Performance Insights | 📈 `365:3607` | 27 | 1980/1440/1024 | **0 links** | 🟡 | 7 tabs designed, no interaction, 302 text nodes without a style |
 | 7 | Alerts & Maintenance | 🚨 `456:2580` | 78 | all | 544 links | ✅ | Most complete module; see gaps for alert states |
-| 8 | Assets | 📦 `1106:25396` | ~81 | all (pages) / 1376 (dialogs) | 139 links | 🟡 | Import flow excellent (35, 0 orphans); Add asset / bulk linking not prototyped |
-| 9 | Sensors | 📡 `911:532` | ~31 | 1980 only | 47 links | 🟡 | 1980 only; Add Sensor frames unnamed and unlinked |
-| 10 | Spare Parts | 🧩 `5225:88605` | ~120 (refactored flow D) | 1980 | ~801 links | ✅ | Strong; prototype variable debt (see G-SP-01) |
-| 11 | System Control | 🎛️ `1414:6529` | ~27 | 1980 only | 243 links | 🟡 | 31 % of text has no style; 1980 only |
-| 12 | Config (Workspace Builder) | 🛠️ `2919:1356` | 3 | 1980/1440 | 19 links | 🟡 | No 1024; no empty/error states |
+| 8 | Assets | 📦 `1106:25396` | ~81 | all (pages) / 1376 and 876 (dialogs) | 139 links | 🟡 | Import flow excellent (35, 0 orphans); Add asset / bulk linking not prototyped |
+| 9 | Sensors | 📡 `911:532` | ~31 | 1980, 1440, 1024 | 47 links | 🟡 | Add Sensor frames unnamed and unlinked |
+| 10 | Spare Parts | 🧩 `5225:88605` | ~120 (refactored flow D) | 1980, 1440, 1024 | ~801 links | ✅ | Strong; prototype variable debt (see G-SP-01) |
+| 11 | System Control | 🎛️ `1414:6529` | ~27 | 1980, 1440, 1024 | 243 links | 🟡 | 31 % of text has no style |
+| 12 | Config (Workspace Builder) | 🛠️ `2919:1356` | 3 | 1980, 1440, 1024 | 19 links | 🟡 | No empty/error states |
 | 13 | 3D View | 🏢 `2514:19099` | ~14 | 1980 | 58 links | 🟡 | Failure states exist for metadata only |
 | 14 | Camera Feed | 📹 `450:1631` | 23 | all | 107 links | ✅ | Missing offline-camera & permission states (verify) |
 | 15 | Administration | ⚙️ `4927:808` | **199** | 1980 only | 1,536 links | 🟡 | Chapters 02–06 strong; 07–11 are the first pass; Overview thin |
@@ -468,7 +468,7 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | G-GL-13 | Clean up the Draft page | Hard to tell archive from trash | Low | M | open |
 | G-GL-14 | Remove Spare Parts demo variables | File weight and confusion | Low | M | open |
 | G-GL-15 | Make the density chip a component | Edit once, update everywhere | Low | S | open |
-| G-GL-16 | Add 1440 and 1024 to four modules | Dev needs 1440/1024 behaviour | High | XL | open |
+| G-GL-16 | Add 1440 and 1024 to four modules | Dev needs 1440/1024 behaviour | High | XL | done |
 
 ### 6.2 Operations Hub
 | ID | Gap | P | Size | Status |
@@ -506,7 +506,7 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | G-AS-01 | Link the Add New Asset screens | Medium | M | open |
 | G-AS-02 | Link bulk sensor linking and removal | Medium | M | open |
 | G-AS-03 | Link the unlinked Asset pages | Medium | M | open |
-| G-AS-04 | Add 876 versions of Asset dialogs | Low | M | open |
+| G-AS-04 | Add 876 versions of Asset dialogs | Low | M | done |
 | G-AS-05 | Design asset type management | High | L | open |
 | G-AS-06 | Design asset lifecycle (warranty, history) | Medium | L | open |
 | G-AS-07 | Show vendor on asset details | Medium | S | open |
@@ -514,7 +514,7 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 ### 6.6 Sensors
 | ID | Gap | P | Size | Status |
 |---|---|---|---|---|
-| G-SE-01 | Add 1440 and 1024 to Sensors | High | XL | open |
+| G-SE-01 | Add 1440 and 1024 to Sensors | High | XL | done |
 | G-SE-02 | Link Add Sensor, Alert History and Analytics | Medium | M | open |
 | G-SE-03 | Design offline and calibration sensor states | High | M | open |
 | G-SE-04 | Link threshold editing to alert rules | Low | M | open |
@@ -523,13 +523,13 @@ Columns: **ID · gap · why it matters · priority (High · Medium · Low) · si
 | ID | Gap | P | Size | Status |
 |---|---|---|---|---|
 | G-SP-01 | Clean Spare Parts prototype scaffolding | Low | M | open |
-| G-SP-02 | Add 1440 and 1024 to Spare Parts | High | XL | open |
+| G-SP-02 | Add 1440 and 1024 to Spare Parts | High | XL | done |
 | G-SP-03 | Link low-stock alert to replenishment | Low | M | open |
 
 ### 6.8 System Control
 | ID | Gap | P | Size | Status |
 |---|---|---|---|---|
-| G-SC-01 | Add 1440 and 1024 to System Control | High | XL | open |
+| G-SC-01 | Add 1440 and 1024 to System Control | High | XL | done |
 | G-SC-02 | Apply text styles in System Control | Medium | M | open |
 | G-SC-03 | Design role-gated screens (viewer, operator) | High | M | open |
 | G-SC-04 | Design command failure and offline states | High | L | open |
@@ -626,7 +626,7 @@ Open questions for the designer: can a Facility operator resolve an alert withou
 - G-DB-02 / G-PI-02 widget and tab states
 
 ### Later
-- Breakpoints for Sensors, System Control, Spare Parts, Administration (G-GL-16)
+- Administration at 1440 and 1024 (G-AD-02) and Config states (G-CF-01): skipped for now by Bassel
 - Feedback source-screen swap (G-GL-03 / G-FB-01), module by module
 - Accessibility and RTL (G-GL-05, G-GL-06)
 
@@ -680,6 +680,7 @@ Rule: if "Must finish" has more than 3 items, the day is already lost. Cut to 3.
 - 15 Dec 2026 · G-AM-02 (alert panel links to camera and asset) set to verify. 4 frames copied onto the Alerts page, 3 flow starts added, 9 card links. Still open in this module: G-AM-05, G-AM-09, G-AM-11 (partly done).
 - 15 Dec 2026 · G-AM-06 (bulk actions on tickets and alerts) and G-AM-08 (ticket life cycle: menus, confirm dialogs, timeline) set to verify. 36 new frames plus 6 flow starts; generic Flow N names on the Alerts page renamed. Figma versions saved.
 ## 9. Changelog (append only, newest first)
+- 16 Dec 2026 · 1440 and 1024 added to Sensors, System Control, Spare Parts and the Asset dialogs. Dialogs are 876 wide at both sizes; side panels are 638 at 1440 and 560 at 1024. Decision: Config and Administration skipped for now. One Config screen at 1024 (51264:16664) was built before that decision and is still in the file. Small fixes on the way: a repeated Control Settings tab hidden in Add New Asset, the first Automation Rules tab renamed Device Control, light and HVAC cards now follow their width.
 - 16 Dec 2026 · Sensors and Assets pages: the Confirmation Linked Sensors slots were empty, now hold a "Sensors linked" toast (51241:22544, 51241:22586). Added "deleted" toasts (51241:22558, 51241:22572). Delete dialogs: titles, names and totals now match their rows. Decision: only deleting assets asks for identity; deleting sensors does not need it.
 - 16 Dec 2026 · Assets, Import Assets: all 30 screens can be reached from the Assets page. Demo hotspots: file format hint (unsupported file), Instructions row (empty file), Floor field (missing columns), Location errors card (no valid rows), progress bar (connection lost, then recovery). Open point: the 120-asset result opens the Assets page that shows 118.
 - 16 Dec 2026 · Assets, Import Assets (4826:12473) audited and organised by step like Add New Asset: Assets Page, Upload, Match Columns, Review, Import, Import Report, Confirmation. System icons, one table style, arrows only on forward buttons, one import session number. Dialogs open over the page as overlays. Previous and duplicate pages were deleted after approval; they remain in the Figma version "Import Assets audited and organised by step".
@@ -872,6 +873,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: ad-prefs
 - **G-GL-16** · Sensors, System Control, Spare Parts and Administration exist at 1980 only. Developers have no 1440 or 1024 behaviour for them.
   - Done when: each module has 1440 and 1024 versions linked in the prototype (tracked per module in SE-01, SC-01, SP-02, AD-02).
+  - Result (16 Dec 2026): Sensors, System Control, Spare Parts and the Asset dialogs have 1440 and 1024 versions. Administration and Config were skipped by Bassel's decision; they stay tracked in G-AD-02 and G-CF-01. Not walked in Present mode.
   - Screens: se-inventory, sp-inventory, sc-main, ad-overview
 - **G-DB-01** · The Hub shows KPI cards but almost nothing is clickable (2 links). The cards do not open their modules.
   - Done when: every KPI opens the right module with the right filter; Back returns with filters kept.
@@ -944,6 +946,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: as-details
 - **G-AS-04** · Dialogs exist at 1376 only. The 876 versions needed for 1024 are missing.
   - Done when: 876 versions of the asset dialogs exist and are linked.
+  - Result (16 Dec 2026): 48 dialogs at 876 (Add New Asset 15, Bulk Sensor Linking 4, Remove Linked Sensors 2, Import Assets 27), under a size bar in each Assets section and linked to each other. The 1376 Add New Asset originals still have no links between steps. Apply and Remove buttons are not linked to a confirmation. Not walked in Present mode.
   - Screens: as-add
 - **G-AS-05** · Asset types appear in tickets and inventory but cannot be managed anywhere. Who adds "Air handling units"?
   - Done when: an Asset types management screen (list, add, rename, archive, in-use warning) is designed and placed in Administration or Assets.
@@ -956,6 +959,7 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: as-details
 - **G-SE-01** · Sensors exist at 1980 only. Developers have no 1440 and 1024 layouts.
   - Done when: inventory, analytics, details and dialogs exist at 1440 and 1024 and are linked.
+  - Result (16 Dec 2026): Analytics, Grid, List and both Edit modes at 1440 and 1024, details panel at 560, 16 dialogs at 876, linked. Not walked in Present mode.
   - Screens: se-inventory
 - **G-SE-02** · Add New Sensor has 17 unnamed frames, mostly unlinked. Alert History and Analytics are also unlinked.
   - Done when: frames are named, linked in order and Alert History and Analytics open from the panel.
@@ -971,12 +975,14 @@ Format, one block per gap (the task board reads it, keep the shape): the line st
   - Screens: sp-inventory
 - **G-SP-02** · Spare Parts is drawn at 1980 only.
   - Done when: 1440 and 1024 exist for inventory, requests, returns and history.
+  - Result (16 Dec 2026): 48 screens (S01-S39, E01-E09) at 1440 and 1024 in section 51265:35088, each size linked to its own size. At 1024 wide tables scroll sideways. The shared Parts / More actions menu is one size. Not every state was viewed up close; not walked in Present mode.
   - Screens: sp-inventory, sp-shortage
 - **G-SP-03** · A low-stock alert should lead to a replenishment request, but no link exists from Alerts.
   - Done when: low-stock alert panel has a "Request replenishment" action that opens the Spare Parts flow.
   - Screens: alerts-list, sp-shortage
 - **G-SC-01** · System Control exists at 1980 only.
   - Done when: overview, device control, scenarios and dialogs exist at 1440 and 1024.
+  - Result (16 Dec 2026): Overview, six device views and Automation Rules at 1440 and 1024, 9 dialogs at 876, 5 panels at 560, linked through the side list and tabs. Not walked in Present mode.
   - Screens: sc-main, sc-hvac
 - **G-SC-02** · System Control has about 800 text nodes with no style, mostly in copies of old frames.
   - Done when: unstyled text count is zero in the current frames and old copies are archived.
@@ -1102,13 +1108,13 @@ Each key is a JPEG in the `screens/` folder, also embedded in `TwinMS-Tasks.html
 | `as-add` | `2031:14497` | Assets · Add New Asset dialog |
 | `as-bulk-link` | `1724:23718` | Assets · Bulk Sensor Linking dialog |
 | `as-remove-link` | `1724:23637` | Assets · Remove Linked Sensors dialog |
-| `se-inventory` | `911:6371` | Sensors · Inventory grid (1980 only) |
+| `se-inventory` | `911:6371` | Sensors · Inventory grid |
 | `se-details` | `1024:3387` | Sensors · Sensor details panel |
 | `se-analytics` | `2123:35949` | Sensors · Analytics tab |
 | `se-add` | `3309:9099` | Sensors · Add New Sensor dialog |
-| `sp-inventory` | `5788:51922` | Spare Parts · Parts inventory (1980 only) |
+| `sp-inventory` | `5788:51922` | Spare Parts · Parts inventory |
 | `sp-shortage` | `5788:53398` | Spare Parts · Resolve shortage |
-| `sc-main` | `1769:15581` | System Control · Overview (1980 only) |
+| `sc-main` | `1769:15581` | System Control · Overview |
 | `sc-hvac` | `3898:68100` | System Control · HVAC devices |
 | `sc-add-rule` | `2395:34007` | System Control · Create automation rule |
 | `sc-scenario` | `2179:30414` | System Control · Scenario details (Eco Mode) |
